@@ -1,1 +1,1 @@
-Description brève avec faute
+Description brève corrigée
